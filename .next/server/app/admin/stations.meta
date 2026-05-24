@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/stations/layout,_N_T_/admin/stations/page,_N_T_/admin/stations"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/stations/__PAGE__",
+    "/admin/stations",
+    "/admin",
+    "/_index",
+    "/_head"
+  ]
+}

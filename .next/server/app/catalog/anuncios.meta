@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/catalog/layout,_N_T_/catalog/anuncios/layout,_N_T_/catalog/anuncios/page,_N_T_/catalog/anuncios"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/catalog/anuncios/__PAGE__",
+    "/catalog/anuncios",
+    "/catalog",
+    "/_index",
+    "/_head"
+  ]
+}

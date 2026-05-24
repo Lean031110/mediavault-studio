@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/catalog/layout,_N_T_/catalog/horario/layout,_N_T_/catalog/horario/page,_N_T_/catalog/horario"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/catalog/horario/__PAGE__",
+    "/catalog/horario",
+    "/catalog",
+    "/_index",
+    "/_head"
+  ]
+}
